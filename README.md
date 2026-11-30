@@ -76,7 +76,6 @@ src/
 │   ├── servidor.js  setupTests.js  utilidades.jsx  fixtures.js
 │   └── config.js    archivoVacio.js
 jest.config.cjs   babel.config.cjs
-docs/cobertura.txt
 ```
 
 ## Decisiones técnicas

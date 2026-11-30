@@ -1,9 +1,9 @@
 # Horizonte Viajes – Pruebas unitarias con Jest, React Testing Library y MSW
 
-- **Curso:** Desarrollo Frontend II (PFY2202) · Duoc UC
-- **Actividad:** Semana 6 (formativa) – "Desarrollando y ejecutando pruebas unitarias"
+- **Curso:** Desarrollo Frontend II 
+- **Actividad:** Semana 6 
 - **Alumno:** Tomás Zúñiga
-- **Repositorio:** `pruebas-unitarias-tomas-zuniga-PFY2202`
+
 
 Se agregan pruebas automatizadas a la aplicación de agencia de viajes de la actividad anterior (React + React Router + Tailwind, con datos desde una API REST y una API GraphQL mock). Todas las llamadas al backend se simulan con **MSW**, así que las pruebas no dependen de ningún servidor.
 
